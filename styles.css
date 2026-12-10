@@ -38,7 +38,7 @@ section{padding:clamp(72px,10vw,140px) var(--pad);scroll-margin-top:40px}
 .price__day{color:var(--em)}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:26px}
 .hero__jar{position:relative;display:grid;place-items:center;height:min(72svh,660px);perspective:900px}
-.hero__jar img{position:relative;height:88%;width:auto;will-change:transform;filter:drop-shadow(0 24px 30px rgba(18,41,31,.22))}
+.hero__jar img{position:relative;height:min(63svh,580px);width:auto;will-change:transform;filter:drop-shadow(0 24px 30px rgba(18,41,31,.22))}
 .facets{position:absolute;inset:0;width:100%;height:100%}
 .facets path{fill:none;stroke:var(--em);stroke-opacity:.3;stroke-width:1;stroke-dasharray:1600;animation:draw 2.4s cubic-bezier(.22,1,.36,1) both}
 .facets__g{transform-origin:center;will-change:transform}
@@ -147,7 +147,7 @@ footer div{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;font-siz
  .top nav{display:none}
  .hero,.cmp,.forms__wrap,.label,.panel,.talk,.order{grid-template-columns:minmax(0,1fr)}
  .hero{grid-template-rows:auto;padding-top:78px;row-gap:24px}
- .hero__jar{height:430px}
+ .hero__jar{height:430px}.hero__jar img{height:380px}
  .price div{padding-right:16px}.price div+div{padding-left:16px}
  .photo{position:static}
  .label dl div{grid-template-columns:minmax(0,1fr);gap:4px}
