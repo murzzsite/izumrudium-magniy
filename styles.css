@@ -16,7 +16,7 @@ h3{font-size:21px}
 section{padding:clamp(72px,10vw,140px) var(--pad);scroll-margin-top:40px}
 
 .top{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px var(--pad);background:var(--deep);color:#fff;border-bottom:2px solid var(--gold)}
-.logo img{width:clamp(215px,19vw,270px);height:auto}
+.logo img{height:46px;width:auto}
 .top nav{display:flex;gap:28px;font-size:15px}
 .top nav a{text-decoration:none}.top nav a:hover{color:var(--gold)}
 
@@ -154,7 +154,7 @@ details[open] p{animation:swap .45s cubic-bezier(.22,1,.36,1)}
 footer{padding:44px var(--pad) 110px;border-top:2px solid var(--gold);background:var(--deep);color:#fff;font-size:15px}
 footer .disc--big{font-size:18px;color:#fff;max-width:44em;margin:0 0 28px}
 .foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px}
-.foot__logo{width:210px}.foot h3{font-size:16px;color:var(--gold);margin:0 0 4px}.foot p{line-height:1.9;margin:10px 0 0}
+.foot__logo{width:170px;height:auto}.foot h3{font-size:16px;color:var(--gold);margin:0 0 4px}.foot p{line-height:1.9;margin:10px 0 0}
 
 @media (max-width:900px){
  body{font-size:17px}
